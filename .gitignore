@@ -33,3 +33,6 @@ build/
 .vscode/
 
 .env
+
+k8s/env
+k8s/env/

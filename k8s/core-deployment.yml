@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: base-bank-core
+  labels:
+    app: cores
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: core
+  template:
+    metadata:
+      labels:
+        app: core
+    spec:
+      containers:
+        - name: coreapp
+          image: panutchinnasuk/multicurrencymonobank:1.2
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: docker
+          envFrom:
+            - secretRef:
+                name: env-secret
+
