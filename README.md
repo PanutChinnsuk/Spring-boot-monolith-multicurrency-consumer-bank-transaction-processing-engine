@@ -1,7 +1,7 @@
 
 # Multicurrency Consumer Banking Engine
 
-> **DISCLAIMER:** This project predates [Reactive Microservice Multicurrency Non-Consumer Bank Transaction Processing Engine](https://github.com/PanutChinnsuk/Spring-boot-reactive-microservice-multicurrency-non-consumer-bank-transaction-processing-engine). Although both are separate projects with different banking domains and architectural approaches, the knowledge and engineering experience gained from this project served as a foundation for the subsequent development of the reactive microservice project, which adopts a completely new approach to system design, architecture, and implementation.
+**DISCLAIMER:** This project's structure and full documentation are available in the [Reactive Microservice Multicurrency Non-Consumer Bank Transaction Processing Engine](https://github.com/PanutChinnsuk/Spring-boot-reactive-microservice-multicurrency-non-consumer-bank-transaction-processing-engine) repository, which represents the newer architectural implementation.
 
 A monolithic consumer banking backend independently designed and implemented from the ground up using **Java**, **Spring Boot**, and **Spring MVC**.
 
